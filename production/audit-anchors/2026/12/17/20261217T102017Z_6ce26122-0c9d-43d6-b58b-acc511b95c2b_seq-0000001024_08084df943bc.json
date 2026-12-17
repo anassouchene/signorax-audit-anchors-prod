@@ -1,0 +1,15 @@
+{
+  "SchemaVersion": "1",
+  "Application": "SignoraX",
+  "Environment": "production",
+  "ChainId": "6ce26122-0c9d-43d6-b58b-acc511b95c2b",
+  "SequenceNumber": 1024,
+  "HeadEventHash": "08084df943bc8a279d0688c3d329aab74693b752bbef0cac50fc5477dc025443",
+  "PreviousAnchorHash": "c9b863df7913b0f488ec6eaa0ac6b693cf061e0eceb5e528f3adb67446caa0c8",
+  "CreatedAtUtc": "2026-12-17T10:20:17.5926394+00:00",
+  "HashAlgorithm": "SHA-256",
+  "MacAlgorithm": "HMAC-SHA256",
+  "KeyId": "k1",
+  "AnchorPayloadHash": "fd62430b904f72f85c3779030384ea8b04c5ca6dabfd292721b390ca4dd05910",
+  "AnchorMac": "41df73b774cecc396bbd984b9f4f5f96867c7d111df815e2313d99e023e9fad9"
+}
